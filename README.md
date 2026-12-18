@@ -5,6 +5,7 @@
 This repository holds **release downloads only**: installers, portable packages, documentation packages, checksums and release notes. The source code is private.
 
 - **Downloads:** see [Releases](https://github.com/HTREASURE-LTD/HTREASURE-ISOcreator-releases/releases).
+- **Security advisories:** see [SECURITY.md](SECURITY.md). **HTSA-2026-0001 (High)** affects 1.0.0 to 1.1.0: until 1.2.0 is released, turn off *Also mount with Windows when verifying* in Tools > Settings.
 - **Check every download** against the release's `SHA256SUMS.txt` before running it:
   ```powershell
   Get-FileHash .\<downloaded file> -Algorithm SHA256
